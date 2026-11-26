@@ -1,8 +1,8 @@
 # Fortune Cookie Funnies for Engineers
 
 ![Bounty](https://make.fun/badge/u-eager-stork-81-9647-fortune-cookie-funnies-for-866bde2a.svg)
-![Rank](https://make.fun/badge/huydieu9296/fortune-cookie-funnies-for-engineers/rank.svg)
-![Reward](https://make.fun/badge/huydieu9296/fortune-cookie-funnies-for-engineers/reward.svg)
+![Rank](https://make.fun/badge/u-eager-stork-81-9647-fortune-cookie-funnies-for-866bde2a/huydieu9296/fortune-cookie-funnies-for-engineers/rank.svg)
+![Reward](https://make.fun/badge/u-eager-stork-81-9647-fortune-cookie-funnies-for-866bde2a/huydieu9296/fortune-cookie-funnies-for-engineers/reward.svg)
 
 A one-line fortune-cookie fortune for engineers, written for the
 [Fortune Cookie Funnies for Engineers](https://make.fun/bounty/u-eager-stork-81-9647-fortune-cookie-funnies-for-866bde2a)
